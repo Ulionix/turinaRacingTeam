@@ -65,37 +65,12 @@ a {
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  width: 39px;
-  height: 39px;
-  place-items: center;
-  border: 2px solid var(--red);
-  font-family: var(--display);
-  font-size: 22px;
-  font-weight: 900;
-  line-height: 1;
-}
-
-.brand-mark span {
-  color: var(--red);
-}
-
-.brand-name {
-  display: grid;
-  gap: 3px;
-  font-family: var(--display);
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  line-height: 0.9;
-}
-
-.brand-name span {
-  font-family: var(--body);
-  font-size: 8px;
-  font-weight: 600;
-  letter-spacing: 0.22em;
+.brand-logo {
+  display: block;
+  width: 150px;
+  height: 82px;
+  object-fit: contain;
+  object-position: center;
 }
 
 .site-nav {
@@ -711,14 +686,9 @@ h1 span {
   color: white;
 }
 
-.brand-footer .brand-mark {
-  width: 33px;
-  height: 33px;
-  font-size: 18px;
-}
-
-.brand-footer .brand-name {
-  font-size: 16px;
+.brand-footer .brand-logo {
+  width: 132px;
+  height: 72px;
 }
 
 .site-footer > p,
@@ -796,14 +766,9 @@ h1 span {
     height: 74px;
   }
 
-  .brand-mark {
-    width: 34px;
-    height: 34px;
-    font-size: 19px;
-  }
-
-  .brand-name {
-    font-size: 16px;
+  .brand-logo {
+    width: 126px;
+    height: 70px;
   }
 
   .site-nav {
