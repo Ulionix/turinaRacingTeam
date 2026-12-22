@@ -631,6 +631,89 @@ h1 span {
   font-size: 13px;
 }
 
+.instagram-support {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 8%;
+  align-items: center;
+  padding-top: 82px;
+  padding-bottom: 82px;
+  background: #e9e8e4;
+}
+
+.support-copy .eyebrow {
+  margin-top: 25px;
+  color: var(--red);
+}
+
+.support-copy h2 {
+  max-width: 650px;
+  margin: 15px 0 18px;
+  font-size: clamp(44px, 5.4vw, 70px);
+  letter-spacing: -0.015em;
+  line-height: 0.93;
+}
+
+.support-copy h2 span {
+  color: var(--red);
+}
+
+.support-copy > p:last-child {
+  max-width: 620px;
+  margin-bottom: 0;
+  color: #6f6e6b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.instagram-card {
+  display: flex;
+  min-width: 0;
+  min-height: 220px;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px;
+  border-left: 5px solid var(--red);
+  background: var(--black);
+  color: white;
+  text-decoration: none;
+  transition: background 160ms ease;
+}
+
+.instagram-card:hover {
+  background: #242121;
+}
+
+.instagram-platform {
+  margin-bottom: 10px;
+  color: #aaa6a4;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.instagram-handle {
+  font-family: var(--display);
+  font-size: clamp(30px, 3.5vw, 43px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.instagram-action {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  margin-top: 18px;
+  border-top: 1px solid #393636;
+  color: #dedbd7;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.instagram-action span {
+  color: var(--red);
+}
+
 .closing {
   position: relative;
   min-height: 295px;
@@ -935,6 +1018,21 @@ h1 span {
 
   .team-person {
     font-size: 21px;
+  }
+
+  .instagram-support {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .support-copy h2 {
+    font-size: clamp(43px, 11vw, 61px);
+  }
+
+  .instagram-card {
+    min-height: 185px;
   }
 
   .closing {
