@@ -557,6 +557,18 @@ h1 span {
   line-height: 1.65;
 }
 
+.pillar-description h4 {
+  margin: 12px 0 5px;
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.pillar-description p {
+  max-width: none;
+}
+
 .team {
   padding: 94px 12% 105px;
   background: #141313;
